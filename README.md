@@ -76,5 +76,3 @@ UI depends only on the **Domain Model**, not API DTOs or Core Data entities.
 - UserDefaults (Recent Searches)
 
 ---
-
-## 📂 Project Structure
